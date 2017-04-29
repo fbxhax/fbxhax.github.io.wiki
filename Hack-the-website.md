@@ -13,7 +13,7 @@ The high level steps to hacking on content locally:
 * Navigate to the repo and launch a local Hugo server
   * `hugo server`
   * Open your browser to: [http://localhost:1313/](http://localhost:1313/)
-* Start [[#hacking on content]] and see your changes rendered live on your local branch and learn how hugo works.
+* Start [hacking on content](#hacking-on-content) and see your changes rendered live on your local branch and learn how hugo works.
 
 When you are ready to contribute follow the [Github Flow](https://guides.github.com/introduction/flow/) process. 
 * fork the website to your own github
