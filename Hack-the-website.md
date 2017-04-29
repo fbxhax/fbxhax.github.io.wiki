@@ -47,7 +47,7 @@ content/
 
 GitHub website offers a very powerful interface to all of key collaboration tools for forking, branching, and even editing of code.  See their [hello world](https://guides.github.com/activities/hello-world/) example and know you can do the same thing with the FairbanksHackathon website content.
 
-If you see [website content](https://github.com/FairbanksHackathon/fairbankshackathon.github.io/tree/hugo/content) you want to do a fix or improvement you can do it all in the Github website GUI.  
+If you see [website content](https://github.com/FairbanksHackathon/fairbankshackathon.github.io/tree/hugo/content) you want to do a fix or improvement to this can be all done in the Github website GUI.  
 
 * Find the [content page](https://github.com/FairbanksHackathon/fairbankshackathon.github.io/tree/hugo/content) you want to modify
 * Click the edit icon (the pencil)
