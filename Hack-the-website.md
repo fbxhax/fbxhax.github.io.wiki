@@ -51,7 +51,7 @@ If you see [website content](https://github.com/FairbanksHackathon/fairbankshack
 
 * Find the [content page](https://github.com/FairbanksHackathon/fairbankshackathon.github.io/tree/hugo/content) you want to modify
 * Click the edit icon (the pencil)
-  * this will automatically create a fork of project
+  * This will automatically create a fork of project
 * Make your change
 * Propose the changes 
   * This action creates a Pull Request for your changes
