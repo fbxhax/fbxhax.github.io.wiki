@@ -26,7 +26,7 @@ When you are ready to contribute follow the [Github Flow](https://guides.github.
 
 ## hacking on content
 
-All the key content pages in FairbanksHackathon is written using [[Markdown]](https://guides.github.com/features/mastering-markdown/).  The content lives in the top level `content` directory hides all the key bits for the banner, content cards, event information, and other content sections.  
+All the key content pages in FairbanksHackathon is written using [Markdown](https://guides.github.com/features/mastering-markdown/).  The content lives in the top level `content` directory hides all the key bits for the banner, content cards, event information, and other content sections.  
 
 The general structure looks like:
 ```
