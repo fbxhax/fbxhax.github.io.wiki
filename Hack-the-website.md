@@ -9,7 +9,7 @@ The FairbanksHackathon website is hosted on [Github's static website hosting pla
 The high level steps to hacking on content locally:
 
 * [Install Hugo](https://gohugo.io/overview/installing/)
-* [Clone FairbanksHackathon](https://help.github.com/articles/cloning-a-repository/)
+* [Clone](https://help.github.com/articles/cloning-a-repository/) the [FairbanksHackathon](https://github.com/FairbanksHackathon/fairbankshackathon.github.io) website repository
 * Navigate to the repo and launch a local Hugo server
   * `hugo server`
   * Open your browser to: [http://localhost:1313/](http://localhost:1313/)
