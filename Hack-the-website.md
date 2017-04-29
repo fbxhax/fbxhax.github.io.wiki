@@ -1,8 +1,8 @@
 The FairbanksHackathon website is hosted on [Github's static website hosting platform](https://pages.github.com/) and is built using [hugo](https://gohugo.io) static site website framework and generator.
 
-* [[#high level overview]]
-* [[#hacking on content]]
-* [[#easy button editing]]
+* [High level overview](#high-level-overview)
+* [Hacking on content](#hacking-on-content)
+* [Easy button editing](#easy-button-editing)
 
 ## high level overview
 
